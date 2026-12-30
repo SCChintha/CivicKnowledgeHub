@@ -1,0 +1,100 @@
+{
+  "app": {
+    "title": "Know Your Constitution",
+    "tagline": "Interactive Constitution Awareness Portal",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "home": "Home",
+    "preamble": "Preamble",
+    "partsSchedules": "Parts & Schedules",
+    "articles": "Explore Articles",
+    "amendments": "Amendments",
+    "quizzes": "Quizzes",
+    "flashcards": "Flashcards",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "a11y": {
+    "language": "Language",
+    "fontSize": "Font size",
+    "decreaseFont": "Decrease font size",
+    "resetFont": "Default font size",
+    "increaseFont": "Increase font size",
+    "darkMode": "Switch to dark mode",
+    "lightMode": "Switch to light mode",
+    "readAloud": "Listen",
+    "stopAudio": "Stop audio"
+  },
+  "home": {
+    "badge": "Republic of India • Civic Awareness Initiative",
+    "heroTitle": "Understand the Constitution of India in Plain Language",
+    "heroSubtitle": "Built for students, first-time voters, educators, and everyday citizens. Search real-life situations, explore Fundamental Rights & Duties, test yourself with scenario quizzes, and learn in English, Hindi, or Telugu.",
+    "searchPlaceholder": "Search by article number (21), keyword (privacy), or situation (police arrested me)...",
+    "searchCta": "Search Constitution",
+    "exploreArticles": "Explore Articles",
+    "startQuiz": "Take a Scenario Quiz",
+    "situationHeading": "Try searching a real-life situation:",
+    "modulesHeading": "Interactive Learning Modules",
+    "modulesSub": "Start anywhere — guests can browse freely without logging in, or sign in to save streaks and badges.",
+    "featuredHeading": "Rights Every Citizen Should Know",
+    "rolesHeading": "Built for Every Civic Role"
+  },
+  "articles": {
+    "title": "Explore Constitutional Articles",
+    "subtitle": "Plain-language explanations, real-life examples, why each Article matters to you, and Legal Expert verification.",
+    "searchPlaceholder": "Search by number (e.g. 21, 51A), keyword, or situation (e.g. police arrested me)...",
+    "allParts": "All Parts",
+    "verifiedOnly": "Verified by Legal Expert only",
+    "verifiedBadge": "Verified by Legal Expert",
+    "whyItMatters": "Why it matters to you",
+    "realLifeExample": "Real-life example",
+    "relatedArticles": "Related Articles",
+    "expertNote": "Legal Expert Note",
+    "landmarkCases": "Landmark Supreme Court Cases",
+    "markAsRead": "Mark as Read",
+    "markedRead": "Read ✓",
+    "noResultsTitle": "No matching articles found",
+    "noResultsBody": "Try clearing a filter or searching with simpler keywords like '21', 'arrest', 'education', or 'speech'."
+  },
+  "auth": {
+    "loginTitle": "Sign In to Your Civic Portal",
+    "loginSubtitle": "Select your role and enter your MongoDB-verified credentials.",
+    "registerTitle": "Create a Citizen, Educator, or Legal Expert Account",
+    "registerSubtitle": "Admin accounts cannot be self-registered. Educator and Legal Expert accounts require Admin approval.",
+    "selectRolePlaceholder": "-- Select Role --",
+    "roleLabel": "Role",
+    "nameLabel": "Full Name",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "languageLabel": "Preferred Language",
+    "classCodeLabel": "Class Code (optional, for students)",
+    "institutionLabel": "School / College / Organization (optional)",
+    "specializationLabel": "Legal Specialization (optional)",
+    "roles": {
+      "admin": "Admin",
+      "educator": "Educator",
+      "citizen": "Citizen",
+      "legalExpert": "Legal Expert"
+    },
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "noAccount": "New to Know Your Constitution?",
+    "haveAccount": "Already have an account?"
+  },
+  "footer": {
+    "exploreHeading": "Explore the Constitution",
+    "aboutHeading": "About",
+    "referencesHeading": "References",
+    "preamble": "Preamble",
+    "partsSchedules": "Parts & Schedules",
+    "amendments": "Amendments",
+    "aboutPortal": "About the Portal",
+    "contact": "Contact",
+    "ministryLaw": "Ministry of Law & Justice",
+    "gazette": "Official Gazette of India",
+    "bottomNote": "This is an educational initiative to simplify awareness of the Indian Constitution."
+  }
+}
